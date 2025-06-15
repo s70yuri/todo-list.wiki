@@ -6,6 +6,6 @@ Because that is never enough TODO apps in the world
 Open `index.html` and update the goals as you wish
 # How can I contribute to the project
 You can contribute by forking the project and proposing Pull Requests.
-Check [Issues](https://github.com/mtsitoara/issues) to see the current
+Check [Issues](https://github.com/s70yuri/todo-list/issues) to see the current
 areas that need help
 
